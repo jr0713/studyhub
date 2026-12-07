@@ -1,0 +1,10 @@
+studyhub.exe
+studyhub-linux-amd64
+*.exe
+*.log
+.env
+config.json
+docs/submission/
+node_modules/
+.next/
+out/
