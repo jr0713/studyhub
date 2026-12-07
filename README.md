@@ -130,6 +130,8 @@ go run .
 | `STUDYHUB_ADDR` | `127.0.0.1:18787` | HTTP 监听地址 |
 | `STUDYHUB_PG_DSN` | `postgres://studyhub@127.0.0.1:5433/studyhub?sslmode=disable` | PostgreSQL 连接串 |
 | `STUDYHUB_SECURE_COOKIES` | 空 | 设为 `1` 时仅通过 HTTPS 发送会话 Cookie |
+| `STUDYHUB_DEMO_MODE` | 空 | 设为 `1`：关闭注册，账号/模型/检索设置只读，禁用本地文件夹扫描 |
+| `STUDYHUB_DAILY_TOKEN_LIMIT` | `0` | 每个用户每日 AI Token 上限；`0` 表示不限 |
 | `STUDYHUB_LLM_FORMAT` | `openai` | 首次启动时从环境变量初始化模型格式 |
 | `STUDYHUB_LLM_BASE_URL` | 空 | 首次启动时初始化接口地址 |
 | `STUDYHUB_LLM_MODEL` | 空 | 首次启动时初始化模型名 |
