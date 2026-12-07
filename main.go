@@ -201,6 +201,8 @@ func contentType(name string) string {
 		return "image/x-icon"
 	case strings.HasSuffix(name, ".json"):
 		return "application/json; charset=utf-8"
+	case strings.HasSuffix(name, ".webmanifest"):
+		return "application/manifest+json; charset=utf-8"
 	default:
 		return "application/octet-stream"
 	}

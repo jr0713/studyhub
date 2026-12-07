@@ -1,0 +1,25 @@
+{
+  "name": "StudyHub 学习中心",
+  "short_name": "StudyHub",
+  "description": "输入任何想学的主题，获得专属学习路线、AI 辅导、随堂练习与遗忘曲线复习。",
+  "lang": "zh-CN",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f5f6f8",
+  "theme_color": "#5751e8",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="web/icon.svg" width="96" height="96" alt="StudyHub">
+</p>
+
 # StudyHub · 通用学习平台
 
 > 想学什么，就从这里开始。
